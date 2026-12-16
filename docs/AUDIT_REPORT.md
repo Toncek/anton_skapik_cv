@@ -1,6 +1,6 @@
 # Repository Audit Report
 
-Initial audit of `/home/toncek/work/projects/anton_skapik_cv` prior to remediation.
+Initial audit of `anton_skapik_cv` prior to remediation.
 
 ## Findings & Planned Remediations
 
